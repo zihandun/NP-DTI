@@ -1,0 +1,12 @@
+torch
+numpy
+pandas
+scikit-learn
+matplotlib
+tqdm
+fair-esm
+rdkit
+torch-geometric
+lightning
+pytorch-lightning
+PyYAML

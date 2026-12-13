@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+*.ckpt
+*.pt
+*.npy
+processed_cache/
+nafm_cache_*/
+nafm_contrast_cache_*/
+results/
+unlabeled_np/coconut_nafm_bank/
